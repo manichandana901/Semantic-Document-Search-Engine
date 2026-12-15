@@ -1,0 +1,7 @@
+test_case,query_or_input,expected_result,actual_result
+Related search,coding and writing software programs,Python for Beginners ranks first,
+Web search,build a website with frontend tools,Building Web Applications is a relevant result,
+Data search,clean and analyze datasets,Introduction to Data Science is a relevant result,
+Unrelated search,astronomy telescope galaxies,No crash; results may have low relevance,
+Empty input,blank query,CLI asks user to enter a search query,
+Vector comparison,(1,0) against (1,1) and (0,1),Cosine and Euclidean values are calculated,
